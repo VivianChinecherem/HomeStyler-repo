@@ -1,0 +1,60 @@
+*{
+    background-color: black;
+}
+.first{
+    border-radius: 15px;
+    padding: 25px;
+    background-position: center;
+    border-color: rgb(180, 3, 3);
+    box-shadow: 0 10px 30px rgb(180, 3, 3);
+    background-color: black;
+    justify-content: center;
+    color: #fff;
+    text-align: center;
+    margin: 50px;
+    backdrop-filter: blur(10px);
+}
+.feedback-container h3 {
+    text-align: center;
+    font-size: 2rem;
+    color: white;
+    margin-bottom: 20px;
+}
+.feedback-form{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+.form-group{
+    margin-bottom: 10px;
+}
+.form-group input, .form-group textarea{
+    width: 100%;
+    padding: 12px 15px;
+    border: none;
+    border-radius: 8px;
+    background-color: rgba(255, 255, 255, 0.2);
+    color: white;
+    backdrop-filter: blur(5px);
+    box-shadow: inset 0 2px 5px rgba(0, 0, 0, 0.1);
+    font-size: 1rem;
+    transition: background-color 0.3s ease, box-shadow 0.3s ease;
+}
+.form-group input:focus, .form-group textarea:focus{
+    background-color: rgba(255, 255, 255, 0.3);
+    box-shadow: 0 0 10px rgba(255, 255, 255, 0.3);
+    outline: none;
+}
+.feedback-form .btn{
+    padding: 12px 20px;
+    background-color: red;
+    border: none;
+    border-radius: 10px;
+    color: white;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+.feedback-form .btn:hover{
+    background-color: black;
+}
